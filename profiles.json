@@ -1,0 +1,80 @@
+[
+    {
+        "id": "20260207143952",
+        "first_name": "Shahrad",
+        "last_name": "Shokri",
+        "full_name": "Shahrad Shokri",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "manager of groups",
+        "national_id": "0970037309",
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T14:39:52.161229"
+    },
+    {
+        "id": "20260207160513",
+        "first_name": "Ashkan",
+        "last_name": "Dareyni",
+        "full_name": "Ashkan Dareyni",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "Forex Trader & A.N.M",
+        "national_id": null,
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T16:05:13.155686"
+    },
+    {
+        "id": "20260207160604",
+        "first_name": "Barsam",
+        "last_name": "Bagheri",
+        "full_name": "Barsam Bagheri",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "Content product for A.N",
+        "national_id": null,
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T16:06:04.386544"
+    },
+    {
+        "id": "20260207160629",
+        "first_name": "Erfan",
+        "last_name": "Shahrabadi",
+        "full_name": "Erfan Shahrabadi",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "forex & crypto trader",
+        "national_id": null,
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T16:06:29.251457"
+    },
+    {
+        "id": "20260207160659",
+        "first_name": "Efran",
+        "last_name": "Abasi",
+        "full_name": "Efran Abasi",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "crypto Trader",
+        "national_id": null,
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T16:06:59.169712"
+    },
+    {
+        "id": "20260207160754",
+        "first_name": "Adrian",
+        "last_name": "Farokhi",
+        "full_name": "Adrian Farokhi",
+        "birth_year": 2009,
+        "age": 17,
+        "occupation": "managing of Content",
+        "national_id": null,
+        "generation": "Gen Z",
+        "career_phase": "Student",
+        "created_at": "2026-02-07T16:07:54.255183"
+    }
+]
